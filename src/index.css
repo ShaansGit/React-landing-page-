@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+#right::-webkit-scrollbar{
+  
+  display: none;
+
+}
+
+
+
+html,body{
+
+  background-color: rgb(237, 234, 234);
+}
